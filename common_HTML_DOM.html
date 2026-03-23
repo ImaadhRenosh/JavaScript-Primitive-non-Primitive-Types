@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JavaScript DOM Selector Methods Reference</title>
+<style>
+body{font-family:Arial,Helvetica,sans-serif;background:#f6f6f6;margin:0;padding:30px;line-height:1.6}
+section{background:#fff;border-radius:10px;padding:20px;margin-bottom:20px;border:1px solid #ddd}
+h1{margin-top:0}
+table{width:100%;border-collapse:collapse;margin-top:10px}
+th,td{border:1px solid #ccc;padding:10px;text-align:left}
+th{background:#eee}
+code{background:#f1f1f1;padding:3px 6px;border-radius:5px}
+pre{background:#f1f1f1;padding:12px;border-radius:8px;overflow-x:auto}
+</style>
+</head>
+<body>
+
+<h1>JavaScript DOM Selector Methods Reference</h1>
+<p>Common DOM selector methods used in modern JavaScript to access HTML elements.</p>
+
+<section>
+<h2>1. Select by ID</h2>
+<table>
+<tr><th>Method</th><th>Description</th><th>Example</th></tr>
+<tr>
+<td><code>document.getElementById()</code></td>
+<td>Selects a single element by its unique ID</td>
+<td><code>const el = document.getElementById("header")</code></td>
+</tr>
+</table>
+
+<pre>
+&lt;div id="header"&gt;Hello&lt;/div&gt;
+
+&lt;script&gt;
+const header = document.getElementById("header")
+header.style.color = "red"
+&lt;/script&gt;
+</pre>
+</section>
+
+<section>
+<h2>2. Select by Class</h2>
+<table>
+<tr><th>Method</th><th>Description</th><th>Example</th></tr>
+<tr>
+<td><code>document.getElementsByClassName()</code></td>
+<td>Selects all elements with a specific class (returns HTMLCollection)</td>
+<td><code>document.getElementsByClassName("card")</code></td>
+</tr>
+</table>
+
+<pre>
+const cards = document.getElementsByClassName("card")
+console.log(cards[0])
+</pre>
+</section>
+
+<section>
+<h2>3. Select by Tag Name</h2>
+<table>
+<tr><th>Method</th><th>Description</th><th>Example</th></tr>
+<tr>
+<td><code>document.getElementsByTagName()</code></td>
+<td>Selects elements by tag name</td>
+<td><code>document.getElementsByTagName("p")</code></td>
+</tr>
+</table>
+
+<pre>
+const paragraphs = document.getElementsByTagName("p")
+</pre>
+</section>
+
+<section>
+<h2>4. querySelector()</h2>
+<table>
+<tr><th>Method</th><th>Description</th><th>Example</th></tr>
+<tr>
+<td><code>document.querySelector()</code></td>
+<td>Selects the FIRST element matching a CSS selector</td>
+<td><code>document.querySelector(".card")</code></td>
+</tr>
+</table>
+
+<pre>
+const card = document.querySelector(".card")
+const button = document.querySelector("#submitBtn")
+</pre>
+</section>
+
+<section>
+<h2>5. querySelectorAll()</h2>
+<table>
+<tr><th>Method</th><th>Description</th><th>Example</th></tr>
+<tr>
+<td><code>document.querySelectorAll()</code></td>
+<td>Selects ALL elements matching a CSS selector (returns NodeList)</td>
+<td><code>document.querySelectorAll(".card")</code></td>
+</tr>
+</table>
+
+<pre>
+const cards = document.querySelectorAll(".card")
+
+cards.forEach(card => {
+  card.style.border = "1px solid black"
+})
+</pre>
+</section>
+
+<section>
+<h2>6. Modern DOM Navigation Selectors</h2>
+<table>
+<tr><th>Property</th><th>Description</th><th>Example</th></tr>
+<tr>
+<td><code>element.children</code></td>
+<td>Select child elements</td>
+<td><code>parent.children</code></td>
+</tr>
+<tr>
+<td><code>element.firstElementChild</code></td>
+<td>First child element</td>
+<td><code>parent.firstElementChild</code></td>
+</tr>
+<tr>
+<td><code>element.lastElementChild</code></td>
+<td>Last child element</td>
+<td><code>parent.lastElementChild</code></td>
+</tr>
+<tr>
+<td><code>element.parentElement</code></td>
+<td>Select parent element</td>
+<td><code>child.parentElement</code></td>
+</tr>
+<tr>
+<td><code>element.nextElementSibling</code></td>
+<td>Next sibling element</td>
+<td><code>item.nextElementSibling</code></td>
+</tr>
+<tr>
+<td><code>element.previousElementSibling</code></td>
+<td>Previous sibling element</td>
+<td><code>item.previousElementSibling</code></td>
+</tr>
+</table>
+</section>
+
+<section>
+<h2>7. Practical Example</h2>
+
+<pre>
+&lt;div id="container"&gt;
+  &lt;p class="text"&gt;Paragraph 1&lt;/p&gt;
+  &lt;p class="text"&gt;Paragraph 2&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;script&gt;
+
+const container = document.getElementById("container")
+
+const firstParagraph = document.querySelector(".text")
+
+const allParagraphs = document.querySelectorAll(".text")
+
+allParagraphs.forEach(p => {
+  p.style.color = "blue"
+})
+
+&lt;/script&gt;
+
+</pre>
+
+</section>
+
+<section>
+<h2>Best Practice Notes</h2>
+<ul>
+<li><code>querySelector</code> and <code>querySelectorAll</code> are the most commonly used in modern JavaScript.</li>
+<li><code>getElementById</code> is the fastest selector for a single element.</li>
+<li><code>querySelectorAll</code> returns a NodeList that supports <code>forEach()</code>.</li>
+<li><code>getElementsByClassName</code> and <code>getElementsByTagName</code> return live HTMLCollections.</li>
+</ul>
+</section>
+
+</body>
+</html>

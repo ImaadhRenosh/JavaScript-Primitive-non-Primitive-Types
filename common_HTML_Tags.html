@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Reference file containing common HTML attributes with examples." />
+  <title>HTML Attributes Reference</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 24px;
+      background: #f7f7f7;
+      color: #222;
+    }
+
+    h1, h2 {
+      color: #111;
+    }
+
+    section {
+      background: #fff;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      padding: 20px;
+      margin-bottom: 20px;
+    }
+
+    code, pre {
+      background: #f1f1f1;
+      border-radius: 6px;
+    }
+
+    code {
+      padding: 2px 6px;
+    }
+
+    pre {
+      padding: 12px;
+      overflow-x: auto;
+      white-space: pre-wrap;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 12px;
+    }
+
+    th, td {
+      border: 1px solid #ccc;
+      padding: 10px;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    th {
+      background: #efefef;
+    }
+
+    .note {
+      font-size: 0.95rem;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Common HTML Attributes Reference</h1>
+    <p class="note">
+      This file is a practical quick-reference for commonly used HTML attributes.
+      It focuses on real-world attributes you will use often in full-stack development.
+    </p>
+  </header>
+
+  <main>
+    <section>
+      <h2>1. Global Attributes</h2>
+      <p>These can be used on most HTML elements.</p>
+      <table>
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Purpose</th>
+            <th>Example</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>id</code></td>
+            <td>Unique identifier for an element.</td>
+            <td><code>&lt;div id="main-content"&gt;&lt;/div&gt;</code></td>
+          </tr>
+          <tr>
+            <td><code>class</code></td>
+            <td>Groups elements for CSS/JS.</td>
+            <td><code>&lt;p class="text-muted small"&gt;Hello&lt;/p&gt;</code></td>
+          </tr>
+          <tr>
+            <td><code>style</code></td>
+            <td>Inline CSS styling.</td>
+            <td><code>&lt;span style="color: blue;"&gt;Text&lt;/span&gt;</code></td>
+          </tr>
+          <tr>
+            <td><code>title</code></td>
+            <td>Tooltip text on hover.</td>
+            <td><code>&lt;abbr title="HyperText Markup Language"&gt;HTML&lt;/abbr&gt;</code></td>
+          </tr>
+          <tr>
+            <td><code>lang</code></td>
+            <td>Language of content.</td>
+            <td><code>&lt;html lang="en"&gt;</code></td>
+          </tr>
+          <tr>
+            <td><code>dir</code></td>
+            <td>Text direction.</td>
+            <td><code>&lt;p dir="rtl"&gt;...&lt;/p&gt;</code></td>
+          </tr>
+          <tr>
+            <td><code>hidden</code></td>
+            <td>Hides element visually.</td>
+            <td><code>&lt;div hidden&gt;Secret&lt;/div&gt;</code></td>
+          </tr>
+          <tr>
+            <td><code>tabindex</code></td>
+            <td>Controls keyboard tab order.</td>
+            <td><code>&lt;button tabindex="1"&gt;Save&lt;/button&gt;</code></td>
+          </tr>
+          <tr>
+            <td><code>contenteditable</code></td>
+            <td>Makes content editable.</td>
+            <td><code>&lt;div contenteditable="true"&gt;Edit me&lt;/div&gt;</code></td>
+          </tr>
+          <tr>
+            <td><code>draggable</code></td>
+            <td>Allows drag behavior.</td>
+            <td><code>&lt;img draggable="true" src="photo.jpg" alt="Photo" /&gt;</code></td>
+          </tr>
+          <tr>
+            <td><code>spellcheck</code></td>
+            <td>Enables/disables spell checking.</td>
+            <td><code>&lt;textarea spellcheck="true"&gt;&lt;/textarea&gt;</code></td>
+          </tr>
+          <tr>
+            <td><code>data-*</code></td>
+            <td>Stores custom data for JS.</td>
+            <td><code>&lt;div data-user-id="42" data-role="admin"&gt;&lt;/div&gt;</code></td>
+          </tr>
+          <tr>
+            <td><code>aria-*</code></td>
+            <td>Accessibility metadata.</td>
+            <td><code>&lt;button aria-label="Close menu"&gt;×&lt;/button&gt;</code></td>
+          </tr>
+          <tr>
+            <td><code>role</code></td>
+            <td>Accessibility role.</td>
+            <td><code>&lt;nav role="navigation"&gt;&lt;/nav&gt;</code></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>2. Link and Navigation Attributes</h2>
+      <pre><code>&lt;a href="https://example.com" target="_blank" rel="noopener noreferrer" download title="Visit site"&gt;
+  Visit Example
+&lt;/a&gt;</code></pre>
+      <table>
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Purpose</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td><code>href</code></td><td>Destination URL.</td></tr>
+          <tr><td><code>target</code></td><td>Where to open link, such as <code>_blank</code>.</td></tr>
+          <tr><td><code>rel</code></td><td>Relationship/security metadata.</td></tr>
+          <tr><td><code>download</code></td><td>Downloads linked resource.</td></tr>
+          <tr><td><code>hreflang</code></td><td>Language of linked document.</td></tr>
+          <tr><td><code>type</code></td><td>MIME type of linked resource.</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>3. Image Attributes</h2>
+      <pre><code>&lt;img
+  src="image.jpg"
+  alt="Profile photo"
+  width="300"
+  height="200"
+  loading="lazy"
+  decoding="async"
+  title="User avatar"
+/&gt;</code></pre>
+      <table>
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Purpose</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td><code>src</code></td><td>Image source path.</td></tr>
+          <tr><td><code>alt</code></td><td>Alternative text for accessibility.</td></tr>
+          <tr><td><code>width</code></td><td>Width of image.</td></tr>
+          <tr><td><code>height</code></td><td>Height of image.</td></tr>
+          <tr><td><code>loading</code></td><td>Lazy/eager loading behavior.</td></tr>
+          <tr><td><code>decoding</code></td><td>Hint for image decoding.</td></tr>
+          <tr><td><code>srcset</code></td><td>Responsive image sources.</td></tr>
+          <tr><td><code>sizes</code></td><td>Size hints for responsive images.</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>4. Form Attributes</h2>
+      <pre><code>&lt;form action="/submit" method="post" autocomplete="on" novalidate&gt;
+  &lt;input
+    type="email"
+    name="email"
+    id="email"
+    placeholder="Enter your email"
+    required
+    autocomplete="email"
+  /&gt;
+  &lt;button type="submit" disabled&gt;Submit&lt;/button&gt;
+&lt;/form&gt;</code></pre>
+      <table>
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Common Element</th>
+            <th>Purpose</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td><code>action</code></td><td><code>form</code></td><td>Where form data is sent.</td></tr>
+          <tr><td><code>method</code></td><td><code>form</code></td><td>HTTP method like GET or POST.</td></tr>
+          <tr><td><code>enctype</code></td><td><code>form</code></td><td>Encoding type for form submission.</td></tr>
+          <tr><td><code>autocomplete</code></td><td><code>form</code>, <code>input</code></td><td>Autofill behavior.</td></tr>
+          <tr><td><code>novalidate</code></td><td><code>form</code></td><td>Disables browser validation.</td></tr>
+          <tr><td><code>type</code></td><td><code>input</code>, <code>button</code></td><td>Field/button type.</td></tr>
+          <tr><td><code>name</code></td><td><code>input</code>, <code>select</code>, <code>textarea</code></td><td>Name sent with form data.</td></tr>
+          <tr><td><code>value</code></td><td><code>input</code>, <code>option</code></td><td>Current/default value.</td></tr>
+          <tr><td><code>placeholder</code></td><td><code>input</code>, <code>textarea</code></td><td>Hint text.</td></tr>
+          <tr><td><code>required</code></td><td><code>input</code>, <code>select</code>, <code>textarea</code></td><td>Makes field mandatory.</td></tr>
+          <tr><td><code>disabled</code></td><td>Form controls</td><td>Disables interaction.</td></tr>
+          <tr><td><code>readonly</code></td><td><code>input</code>, <code>textarea</code></td><td>Prevents editing.</td></tr>
+          <tr><td><code>checked</code></td><td><code>input type="checkbox/radio"</code></td><td>Preselects option.</td></tr>
+          <tr><td><code>selected</code></td><td><code>option</code></td><td>Preselects dropdown option.</td></tr>
+          <tr><td><code>multiple</code></td><td><code>select</code>, <code>input type="file"</code></td><td>Allows multiple values.</td></tr>
+          <tr><td><code>min</code></td><td><code>input</code></td><td>Minimum allowed value.</td></tr>
+          <tr><td><code>max</code></td><td><code>input</code></td><td>Maximum allowed value.</td></tr>
+          <tr><td><code>step</code></td><td><code>input</code></td><td>Increment step size.</td></tr>
+          <tr><td><code>minlength</code></td><td><code>input</code>, <code>textarea</code></td><td>Minimum character count.</td></tr>
+          <tr><td><code>maxlength</code></td><td><code>input</code>, <code>textarea</code></td><td>Maximum character count.</td></tr>
+          <tr><td><code>pattern</code></td><td><code>input</code></td><td>Regex validation pattern.</td></tr>
+          <tr><td><code>accept</code></td><td><code>input type="file"</code></td><td>Allowed file types.</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>5. Audio and Video Attributes</h2>
+      <pre><code>&lt;video src="movie.mp4" controls width="640" height="360" autoplay muted loop poster="cover.jpg"&gt;&lt;/video&gt;
+&lt;audio src="song.mp3" controls preload="metadata"&gt;&lt;/audio&gt;</code></pre>
+      <table>
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Purpose</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td><code>src</code></td><td>Media file path.</td></tr>
+          <tr><td><code>controls</code></td><td>Shows playback controls.</td></tr>
+          <tr><td><code>autoplay</code></td><td>Starts automatically.</td></tr>
+          <tr><td><code>muted</code></td><td>Starts muted.</td></tr>
+          <tr><td><code>loop</code></td><td>Repeats media.</td></tr>
+          <tr><td><code>preload</code></td><td>Loading hint.</td></tr>
+          <tr><td><code>poster</code></td><td>Preview image for video.</td></tr>
+          <tr><td><code>width</code></td><td>Display width.</td></tr>
+          <tr><td><code>height</code></td><td>Display height.</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>6. Table Attributes You’ll Still See</h2>
+      <p class="note">Modern HTML usually handles table styling with CSS, but these are useful to recognize.</p>
+      <pre><code>&lt;table&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th scope="col" colspan="2"&gt;User Info&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td rowspan="2"&gt;John&lt;/td&gt;
+      &lt;td&gt;Admin&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;</code></pre>
+      <table>
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Purpose</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td><code>colspan</code></td><td>Spans across multiple columns.</td></tr>
+          <tr><td><code>rowspan</code></td><td>Spans across multiple rows.</td></tr>
+          <tr><td><code>scope</code></td><td>Improves accessibility for headers.</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>7. Script and Resource Attributes</h2>
+      <pre><code>&lt;script src="app.js" defer&gt;&lt;/script&gt;
+&lt;link rel="stylesheet" href="styles.css" media="all" /&gt;</code></pre>
+      <table>
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Common Element</th>
+            <th>Purpose</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td><code>src</code></td><td><code>script</code></td><td>External JS file path.</td></tr>
+          <tr><td><code>defer</code></td><td><code>script</code></td><td>Runs script after HTML parsing.</td></tr>
+          <tr><td><code>async</code></td><td><code>script</code></td><td>Loads script asynchronously.</td></tr>
+          <tr><td><code>type</code></td><td><code>script</code>, <code>link</code></td><td>Resource type.</td></tr>
+          <tr><td><code>rel</code></td><td><code>link</code></td><td>Relationship, such as stylesheet.</td></tr>
+          <tr><td><code>href</code></td><td><code>link</code></td><td>External resource URL.</td></tr>
+          <tr><td><code>media</code></td><td><code>link</code></td><td>Media query target.</td></tr>
+          <tr><td><code>crossorigin</code></td><td><code>script</code>, <code>img</code>, <code>link</code></td><td>CORS handling.</td></tr>
+          <tr><td><code>integrity</code></td><td><code>script</code>, <code>link</code></td><td>Subresource Integrity check.</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>8. Semantic and Structural Example</h2>
+      <pre><code>&lt;article id="post-1" class="card" data-category="html" aria-labelledby="post-title"&gt;
+  &lt;h2 id="post-title"&gt;HTML Basics&lt;/h2&gt;
+  &lt;p title="Intro paragraph"&gt;Learn common attributes quickly.&lt;/p&gt;
+  &lt;button type="button" aria-label="Read more about HTML basics"&gt;Read More&lt;/button&gt;
+&lt;/article&gt;</code></pre>
+    </section>
+
+    <section>
+      <h2>9. Best-Practice Notes</h2>
+      <ul>
+        <li>Always use <code>alt</code> on images.</li>
+        <li>Use <code>label</code> with form inputs for accessibility.</li>
+        <li>Prefer CSS classes over too much inline <code>style</code>.</li>
+        <li>Use <code>data-*</code> for custom JS hooks instead of misusing classes.</li>
+        <li>Use <code>target="_blank"</code> together with <code>rel="noopener noreferrer"</code>.</li>
+        <li>Use semantic tags like <code>header</code>, <code>main</code>, <code>section</code>, <code>article</code>, <code>nav</code>, and <code>footer</code>.</li>
+        <li>Use <code>defer</code> on most external scripts.</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
